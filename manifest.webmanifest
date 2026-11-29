@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Provisio",
   "short_name": "Provisio",
-  "description": "Slim voorraadbeheer voor je keuken: voorraad, vervaldatums, boodschappen en recepten.",
+  "description": "Slim voorraadbeheer voor je huis: voorraad, vervaldatums, boodschappen, recepten en medicijnen.",
   "lang": "nl",
   "dir": "ltr",
   "start_url": "./",
@@ -12,8 +12,8 @@
     "standalone"
   ],
   "orientation": "any",
-  "background_color": "#f3fbf8",
-  "theme_color": "#f3fbf8",
+  "background_color": "#fffbf3",
+  "theme_color": "#fffbf3",
   "categories": [
     "food",
     "lifestyle",

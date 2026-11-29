@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f3fbf8">
+<meta name="theme-color" content="#fffbf3">
 <meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -23,11 +23,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0&icon_names=arrow_upward,barcode_scanner,close,dark_mode,document_scanner,favorite,history,home,hourglass_top,install_mobile,inventory_2,light_mode,medication,menu,notifications,nutrition,person,photo_camera,record_voice_over,restaurant_menu,settings,shelves,shopping_cart&display=block">
 <style>/* =====================================================================
    Provisio — Material Design 3 (m3.material.io/styles)
-   Kleur: tonaal schema afgeleid van Provisio-groen #2f6f5e (licht + donker)
+   Kleur: warm geel/amber tonaal schema (licht #765b00, donker en Avond #ffc46b)
    Typografie: Roboto, M3-type scale · Vorm: M3 corner radius scale
    Elevatie: tonale oppervlakken + M3-schaduwniveaus · Statussen: state layers
    ===================================================================== */
-:root{--md-sys-color-primary:#026b57;--md-sys-color-on-primary:#ffffff;--md-sys-color-primary-container:#9cf3d9;--md-sys-color-on-primary-container:#005141;--md-sys-color-secondary:#47645b;--md-sys-color-on-secondary:#ffffff;--md-sys-color-secondary-container:#c9eadf;--md-sys-color-on-secondary-container:#304c44;--md-sys-color-tertiary:#19667d;--md-sys-color-on-tertiary:#ffffff;--md-sys-color-tertiary-container:#b7eaff;--md-sys-color-on-tertiary-container:#004e61;--md-sys-color-error:#b3261e;--md-sys-color-on-error:#ffffff;--md-sys-color-error-container:#f9dedc;--md-sys-color-on-error-container:#8c1d18;--md-sys-color-surface:#f3fbf8;--md-sys-color-surface-dim:#d4dcd9;--md-sys-color-surface-bright:#f3fbf8;--md-sys-color-surface-container-lowest:#ffffff;--md-sys-color-surface-container-low:#eef5f3;--md-sys-color-surface-container:#e8efed;--md-sys-color-surface-container-high:#e2eae7;--md-sys-color-surface-container-highest:#dde4e1;--md-sys-color-on-surface:#171d1b;--md-sys-color-on-surface-variant:#3b4a45;--md-sys-color-outline:#6b7a75;--md-sys-color-outline-variant:#b9cac4;--md-sys-color-inverse-surface:#2c3230;--md-sys-color-inverse-on-surface:#ebf2f0;--md-sys-color-inverse-primary:#81d7be;--md-sys-color-warn-red:#af3c25;--md-sys-color-warn-red-container:#ffdbd1;--md-sys-color-on-warn-red-container:#8b190a;--md-sys-color-warn-orange:#a65500;--md-sys-color-warn-orange-container:#ffdcc4;--md-sys-color-on-warn-orange-container:#703800;--md-sys-color-warn-yellow:#866600;--md-sys-color-warn-yellow-container:#ffdea2;--md-sys-color-on-warn-yellow-container:#5a4300;--md-sys-color-ok:#047339;--md-sys-color-ok-container:#9af7b3;--md-sys-color-on-ok-container:#005227;--md-sys-color-info:#0067a8;--md-sys-color-info-container:#d3e4ff;--md-sys-color-on-info-container:#004a7a;
+:root{--md-sys-color-primary:#765b00;--md-sys-color-on-primary:#ffffff;--md-sys-color-primary-container:#ffdf93;--md-sys-color-on-primary-container:#241a00;--md-sys-color-secondary:#6a5d3f;--md-sys-color-on-secondary:#ffffff;--md-sys-color-secondary-container:#f3e1bb;--md-sys-color-on-secondary-container:#231b04;--md-sys-color-tertiary:#8c4f28;--md-sys-color-on-tertiary:#ffffff;--md-sys-color-tertiary-container:#ffdbc8;--md-sys-color-on-tertiary-container:#331200;--md-sys-color-error:#b3261e;--md-sys-color-on-error:#ffffff;--md-sys-color-error-container:#f9dedc;--md-sys-color-on-error-container:#8c1d18;--md-sys-color-surface:#fffbf3;--md-sys-color-surface-dim:#e2d9c8;--md-sys-color-surface-bright:#fffbf3;--md-sys-color-surface-container-lowest:#ffffff;--md-sys-color-surface-container-low:#fbf3e4;--md-sys-color-surface-container:#f6eddc;--md-sys-color-surface-container-high:#f0e7d6;--md-sys-color-surface-container-highest:#eae1d0;--md-sys-color-on-surface:#1e1b13;--md-sys-color-on-surface-variant:#4c4639;--md-sys-color-outline:#7d7667;--md-sys-color-outline-variant:#cfc6b4;--md-sys-color-inverse-surface:#333027;--md-sys-color-inverse-on-surface:#f7f0e2;--md-sys-color-inverse-primary:#f0c048;--md-sys-color-warn-red:#af3c25;--md-sys-color-warn-red-container:#ffdbd1;--md-sys-color-on-warn-red-container:#8b190a;--md-sys-color-warn-orange:#a65500;--md-sys-color-warn-orange-container:#ffdcc4;--md-sys-color-on-warn-orange-container:#703800;--md-sys-color-warn-yellow:#866600;--md-sys-color-warn-yellow-container:#ffdea2;--md-sys-color-on-warn-yellow-container:#5a4300;--md-sys-color-ok:#047339;--md-sys-color-ok-container:#9af7b3;--md-sys-color-on-ok-container:#005227;--md-sys-color-info:#0067a8;--md-sys-color-info-container:#d3e4ff;--md-sys-color-on-info-container:#004a7a;
   --md-sys-color-scrim:#000;--md-sys-color-shadow:#000;
   /* type scale */
   --md-ref-typeface-brand:Roboto,"Roboto Flex",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
@@ -56,7 +56,7 @@
   --artifact-overlay:rgba(0,0,0,.32);--artifact-shadow:var(--md-sys-elevation-level3);
   --r:var(--md-sys-shape-corner-medium);--nav-w:280px;--mono:var(--md-ref-typeface-mono);
 }
-html[data-theme='dark']{--md-sys-color-primary:#81d7be;--md-sys-color-on-primary:#00382c;--md-sys-color-primary-container:#005141;--md-sys-color-on-primary-container:#9cf3d9;--md-sys-color-secondary:#adcdc3;--md-sys-color-on-secondary:#1a352d;--md-sys-color-secondary-container:#304c44;--md-sys-color-on-secondary-container:#c9eadf;--md-sys-color-tertiary:#8ed0e9;--md-sys-color-on-tertiary:#003543;--md-sys-color-tertiary-container:#004e61;--md-sys-color-on-tertiary-container:#b7eaff;--md-sys-color-error:#f2b8b5;--md-sys-color-on-error:#601410;--md-sys-color-error-container:#8c1d18;--md-sys-color-on-error-container:#f9dedc;--md-sys-color-surface:#0e1513;--md-sys-color-surface-dim:#0e1513;--md-sys-color-surface-bright:#343a38;--md-sys-color-surface-container-lowest:#07100d;--md-sys-color-surface-container-low:#171d1b;--md-sys-color-surface-container:#1b211f;--md-sys-color-surface-container-high:#252b29;--md-sys-color-surface-container-highest:#303634;--md-sys-color-on-surface:#dde4e1;--md-sys-color-on-surface-variant:#b9cac4;--md-sys-color-outline:#84948f;--md-sys-color-outline-variant:#3b4a45;--md-sys-color-inverse-surface:#dde4e1;--md-sys-color-inverse-on-surface:#2c3230;--md-sys-color-inverse-primary:#026b57;--md-sys-color-warn-red:#ffa088;--md-sys-color-warn-red-container:#8b190a;--md-sys-color-on-warn-red-container:#ffdbd1;--md-sys-color-warn-orange:#ffaf72;--md-sys-color-warn-orange-container:#703800;--md-sys-color-on-warn-orange-container:#ffdcc4;--md-sys-color-warn-yellow:#f9c540;--md-sys-color-warn-yellow-container:#5a4300;--md-sys-color-on-warn-yellow-container:#ffdea2;--md-sys-color-ok:#78d493;--md-sys-color-ok-container:#005227;--md-sys-color-on-ok-container:#9af7b3;--md-sys-color-info:#97c4ff;--md-sys-color-info-container:#004a7a;--md-sys-color-on-info-container:#d3e4ff;--artifact-overlay:rgba(0,0,0,.5)}
+html[data-theme='dark']{--md-sys-color-primary:#ffc46b;--md-sys-color-on-primary:#2b1900;--md-sys-color-primary-container:#5c3d00;--md-sys-color-on-primary-container:#ffe2b8;--md-sys-color-secondary:#f2cf9c;--md-sys-color-on-secondary:#2e1f08;--md-sys-color-secondary-container:#4a3a22;--md-sys-color-on-secondary-container:#ffe7c4;--md-sys-color-tertiary:#f5bfa0;--md-sys-color-on-tertiary:#3a1d0b;--md-sys-color-tertiary-container:#5b3420;--md-sys-color-on-tertiary-container:#ffdcc8;--md-sys-color-error:#ffb4a8;--md-sys-color-on-error:#5c0f05;--md-sys-color-error-container:#7d1d10;--md-sys-color-on-error-container:#ffdad3;--md-sys-color-surface:#16120d;--md-sys-color-surface-dim:#16120d;--md-sys-color-surface-bright:#3a3128;--md-sys-color-surface-container-lowest:#0f0c08;--md-sys-color-surface-container-low:#1e1912;--md-sys-color-surface-container:#231d15;--md-sys-color-surface-container-high:#2d261c;--md-sys-color-surface-container-highest:#383026;--md-sys-color-on-surface:#fff4e3;--md-sys-color-on-surface-variant:#ecdcc3;--md-sys-color-outline:#c4ab86;--md-sys-color-outline-variant:#8a7558;--md-sys-color-inverse-surface:#fff4e3;--md-sys-color-inverse-on-surface:#2d261c;--md-sys-color-inverse-primary:#7a5100;--md-sys-color-warn-red:#ff9e8c;--md-sys-color-warn-red-container:#6e1c10;--md-sys-color-on-warn-red-container:#ffdad2;--md-sys-color-warn-orange:#ffb56b;--md-sys-color-warn-orange-container:#5c3300;--md-sys-color-on-warn-orange-container:#ffdcbf;--md-sys-color-warn-yellow:#ffe27a;--md-sys-color-warn-yellow-container:#4d3d00;--md-sys-color-on-warn-yellow-container:#fff0b8;--md-sys-color-ok:#9fe3a7;--md-sys-color-ok-container:#1f4a26;--md-sys-color-on-ok-container:#c8f7cb;--md-sys-color-info:#b9d0ff;--md-sys-color-info-container:#23395c;--md-sys-color-on-info-container:#dce7ff;--artifact-overlay:rgba(0,0,0,.6)}
 html{color-scheme:light}html[data-theme='dark']{color-scheme:dark}
 html[data-pal='avond']{--md-sys-color-primary:#ffc46b;--md-sys-color-on-primary:#2b1900;--md-sys-color-primary-container:#5c3d00;--md-sys-color-on-primary-container:#ffe2b8;--md-sys-color-secondary:#f2cf9c;--md-sys-color-on-secondary:#2e1f08;--md-sys-color-secondary-container:#4a3a22;--md-sys-color-on-secondary-container:#ffe7c4;--md-sys-color-tertiary:#f5bfa0;--md-sys-color-on-tertiary:#3a1d0b;--md-sys-color-tertiary-container:#5b3420;--md-sys-color-on-tertiary-container:#ffdcc8;--md-sys-color-error:#ffb4a8;--md-sys-color-on-error:#5c0f05;--md-sys-color-error-container:#7d1d10;--md-sys-color-on-error-container:#ffdad3;--md-sys-color-surface:#16120d;--md-sys-color-surface-dim:#16120d;--md-sys-color-surface-bright:#3a3128;--md-sys-color-surface-container-lowest:#0f0c08;--md-sys-color-surface-container-low:#1e1912;--md-sys-color-surface-container:#231d15;--md-sys-color-surface-container-high:#2d261c;--md-sys-color-surface-container-highest:#383026;--md-sys-color-on-surface:#fff4e3;--md-sys-color-on-surface-variant:#ecdcc3;--md-sys-color-outline:#c4ab86;--md-sys-color-outline-variant:#8a7558;--md-sys-color-inverse-surface:#fff4e3;--md-sys-color-inverse-on-surface:#2d261c;--md-sys-color-inverse-primary:#7a5100;--md-sys-color-warn-red:#ff9e8c;--md-sys-color-warn-red-container:#6e1c10;--md-sys-color-on-warn-red-container:#ffdad2;--md-sys-color-warn-orange:#ffb56b;--md-sys-color-warn-orange-container:#5c3300;--md-sys-color-on-warn-orange-container:#ffdcbf;--md-sys-color-warn-yellow:#ffe27a;--md-sys-color-warn-yellow-container:#4d3d00;--md-sys-color-on-warn-yellow-container:#fff0b8;--md-sys-color-ok:#9fe3a7;--md-sys-color-ok-container:#1f4a26;--md-sys-color-on-ok-container:#c8f7cb;--md-sys-color-info:#b9d0ff;--md-sys-color-info-container:#23395c;--md-sys-color-on-info-container:#dce7ff;--artifact-overlay:rgba(0,0,0,.6)}
 /* Avond: warm, weinig blauw licht, sterk contrast. Duidelijke focusrand, gedempte foto's tegen verblinding. */
@@ -452,15 +452,15 @@ blockquote{margin:6px 0;padding:4px 10px;border-left:3px solid var(--md-sys-colo
 details.card>summary{cursor:pointer}
 @media screen and (min-width:1101px){.stats.s4{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* Snel scannen */
-.bulk-last{display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border-left:6px solid var(--md-sys-color-primary,#0a7)}
+.bulk-last{display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border-left:6px solid var(--md-sys-color-primary,#765b00)}
 .bulk-last .thumb{width:64px;height:64px;flex:none}
 .bulk-last .bl-ico{font-size:40px;line-height:1;flex:none;width:56px;text-align:center}
 .bulk-last .bl-t{font-size:clamp(20px,2.6vw,30px);font-weight:700;line-height:1.2}
-.bulk-last .bl-n{color:var(--md-sys-color-primary,#0a7)}
+.bulk-last .bl-n{color:var(--md-sys-color-primary,#765b00)}
 .bulk-last .bl-s{font-size:clamp(15px,1.7vw,19px);opacity:.8;margin-top:2px}
 .bulk-last .bl-act .btn{min-height:48px;min-width:56px;font-size:17px}
 .bulk-last.pop{animation:bulkpop .35s ease-out}
-@keyframes bulkpop{from{background:color-mix(in srgb,var(--md-sys-color-primary,#0a7) 22%,transparent)}to{background:transparent}}
+@keyframes bulkpop{from{background:color-mix(in srgb,var(--md-sys-color-primary,#765b00) 22%,transparent)}to{background:transparent}}
 @media (prefers-reduced-motion:reduce){.bulk-last.pop{animation:none}}
 .bulk-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;text-align:center}
 .bulk-stats>div{padding:8px 4px;border-radius:12px;background:var(--md-sys-color-surface-container,rgba(0,0,0,.04))}
@@ -473,7 +473,7 @@ details.card>summary{cursor:pointer}
 @media (max-width:640px){.bulk-last{flex-wrap:wrap}.bulk-last .bl-act{width:100%}}
 /* Niet dringend */
 .calm-opt{padding:12px 14px;border:2px solid transparent}
-.calm-opt.on{border-color:var(--md-sys-color-primary,#0a7)}
+.calm-opt.on{border-color:var(--md-sys-color-primary,#765b00)}
 /* Uitklaplijsten leesbaar in donkere modus (de lijst zelf krijgt anders een witte achtergrond) */
 html[data-theme='dark'] select.inp{background-color:var(--md-sys-color-surface-container-high);color:var(--md-sys-color-on-surface)}
 html[data-theme='dark'] select option,html[data-theme='dark'] select optgroup{background-color:var(--md-sys-color-surface-container-highest);color:var(--md-sys-color-on-surface)}
@@ -489,6 +489,19 @@ html[data-theme='dark'] select option:disabled{color:var(--md-sys-color-on-surfa
 .crop-box i{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:#fff;border:2px solid var(--md-sys-color-primary,#1a73e8);box-sizing:border-box;touch-action:none}
 .crop-box i[data-h=nw]{left:0;top:0;cursor:nwse-resize}.crop-box i[data-h=ne]{right:0;top:0;cursor:nesw-resize}
 .crop-box i[data-h=sw]{left:0;bottom:0;cursor:nesw-resize}.crop-box i[data-h=se]{right:0;bottom:0;cursor:nwse-resize}
+.ph-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:6px}
+.ph-opt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:16px;border:1px solid var(--md-sys-color-outline-variant);border-radius:var(--md-sys-shape-corner-large,16px);background:var(--md-sys-color-surface-container-low);color:var(--md-sys-color-on-surface);cursor:pointer;font:inherit}
+.ph-opt:hover,.ph-opt:focus-visible{background:var(--md-sys-color-surface-container-high)}.ph-opt b{font-size:16px}.ph-ico{font-size:26px;line-height:1}
+.ph-list{display:flex;flex-direction:column;gap:10px}
+.ph-row{padding:12px;border:1px solid var(--md-sys-color-outline-variant);border-radius:var(--md-sys-shape-corner-medium);background:var(--md-sys-color-surface-container-lowest);color:var(--md-sys-color-on-surface)}
+.ph-head{display:flex;gap:8px;align-items:flex-start}
+.ph-tiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+.ph-tile{position:relative;width:92px;height:92px;padding:0;border:2px solid var(--md-sys-color-outline-variant);border-radius:12px;overflow:hidden;background:#fff;color:#1e1b13;cursor:pointer;flex:none}
+.ph-tile img{width:100%;height:100%;object-fit:contain;display:block}
+.ph-tile[aria-pressed="true"]{border:3px solid var(--md-sys-color-primary);box-shadow:0 0 0 2px var(--md-sys-color-primary-container)}
+.ph-tile[aria-pressed="true"]::after{content:'✓';position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;background:var(--md-sys-color-primary);color:var(--md-sys-color-on-primary);font-size:14px;line-height:22px;text-align:center;font-weight:700}
+.ph-k{position:absolute;left:0;bottom:0;padding:1px 6px;font-size:11px;background:color-mix(in srgb,var(--md-sys-color-surface) 88%,transparent);color:var(--md-sys-color-on-surface);border-top-right-radius:8px}
+.ph-tile.broken{display:none}
 </style>
 </head>
 <body>
@@ -1679,7 +1692,7 @@ VIEW_RENDER.voorraad=function(){const f=UI.inv;if(UI.params.status!=null&&UI.par
    '<select class="inp" style="max-width:220px" data-change="invFilter" data-k="loc"><option value="">Alle opslagplaatsen</option>'+sel(f.loc,M.locations().map(l=>[l.id,l.name]))+'</select>'+
    '<select class="inp" style="max-width:200px" data-change="invFilter" data-k="cat"><option value="">Alle categorieën</option>'+sel(f.cat,M.categoriesFor(UI.dom||'').map(c=>c.name))+'</select>'+
    '<select class="inp" style="max-width:170px" data-change="invFilter" data-k="sort">'+sel(f.sort,[['naam','Sorteer: naam'],['vervaldatum','Sorteer: vervaldatum'],['locatie','Sorteer: locatie'],['hoeveelheid','Sorteer: weinig voorraad']])+'</select>'+
-   '<span class="grow"></span><button type="button" class="btn" data-act="invPrint">🖨 Afdrukken</button><button type="button" class="btn" data-act="exportInv">⬇ Excel</button><button type="button" class="btn" data-act="go" data-view="scanner" data-pmode="uit">📤 Lege verpakking</button><button type="button" class="btn primary" data-act="scanMode" data-mode="manueel">+ Product</button></div>';
+   '<span class="grow"></span><button type="button" class="btn'+(ISEL.on?' primary':'')+'" data-act="invSelToggle" data-glean-id="inv-select-toggle">'+(ISEL.on?'✕ Stoppen met selecteren':'☑ Meerdere verplaatsen')+'</button><button type="button" class="btn" data-act="photoHub" data-glean-id="inv-photos" title="Foto’s zoeken voor producten zonder foto">🖼 Foto’s'+(()=>{const n=phTodo(UI.dom||'',false).length;return n?' ('+n+')':''})()+'</button><button type="button" class="btn" data-act="invPrint">🖨 Afdrukken</button><button type="button" class="btn" data-act="exportInv">⬇ Excel</button><button type="button" class="btn" data-act="go" data-view="scanner" data-pmode="uit">📤 Lege verpakking</button><button type="button" class="btn primary" data-act="scanMode" data-mode="manueel">+ Product</button></div>';
   h+='<div class="row" style="margin:-4px 0 14px">'+STATUS_FILTERS.map(s=>'<button type="button" class="chip" aria-pressed="'+(f.status===s[0])+'" data-act="invStatus" data-s="'+s[0]+'">'+s[1]+'</button>').join('')+'<label class="check small" style="margin-left:6px"><input type="checkbox" '+(f.showEmpty?'checked':'')+' data-change="invFilter" data-k="showEmpty"> Ook lege producten</label></div>';
   const q=norm(f.q);let rows=M.products().map(p=>{let ls=M.fifoLots(p.id);const all=ls;if(f.loc)ls=ls.filter(l=>l.locationId===f.loc);return {p,ls,all,total:M.productTotal(p.id),level:M.productLevel(p.id)}});
   rows=rows.filter(r=>{const p=r.p;if(q&&!norm([p.name,p.brand,p.barcode,p.sub,p.category].join(' ')).includes(q))return false;if(f.cat&&p.category!==f.cat)return false;
@@ -1689,11 +1702,11 @@ VIEW_RENDER.voorraad=function(){const f=UI.inv;if(UI.params.status!=null&&UI.par
       case 'geopend':return r.ls.some(l=>l.opened);case 'geendatum':return ex.some(e=>e.level==='none');case 'controle':return r.ls.some(l=>l.needsCheck)}return true});
   const firstExp=r=>{const d=r.ls.map(l=>M.lotExpiry(l).date).filter(Boolean).sort()[0];return d||'9999'};
   if(f.sort==='vervaldatum')rows.sort((a,b)=>firstExp(a)<firstExp(b)?-1:1);else if(f.sort==='locatie')rows.sort((a,b)=>M.locName(a.ls[0]&&a.ls[0].locationId).localeCompare(M.locName(b.ls[0]&&b.ls[0].locationId)));else if(f.sort==='hoeveelheid')rows.sort((a,b)=>((a.total/(a.p.minStock||1e9))-(b.total/(b.p.minStock||1e9))));
-  h+='<div class="small muted" style="margin-bottom:8px">'+plural(rows.length,'product','producten')+'</div>';
+  h+='<div class="small muted" style="margin-bottom:8px">'+plural(rows.length,'product','producten')+(ISEL.on?' · vink aan wat mee moet':'')+'</div>';if(ISEL.on){ISEL.vis=rows.map(r=>r.p.id);h+=invBulkBar()}
   if(!rows.length)return h+'<div class="card empty">Geen producten gevonden. '+(M.products().length?'Pas de filters aan.':'Begin met scannen of voeg manueel een product toe.')+'</div>';
   rows.forEach(r=>h+=productCard(r));return h};
 function productCard(r){const p=r.p;const first=r.ls[0];const e=first?M.lotExpiry(first):null;
-  let h='<div class="prod" data-glean-id="prod-'+esc(p.id)+'">'+thumb(p)+'<div class="info"><div class="row nowrap between"><div style="min-width:0"><div class="name" data-act="product" data-id="'+esc(p.id)+'">'+esc(p.name)+(p.brand?' <span class="muted" style="font-weight:400">· '+esc(p.brand)+'</span>':'')+scoreChip(p)+'</div><div class="small muted">'+esc([p.category,p.sub].filter(Boolean).join(' › '))+'</div></div><div style="text-align:right"><div class="qty">'+esc(fmtQty(r.total,p.unit))+'</div>'+
+  let h='<div class="prod" data-glean-id="prod-'+esc(p.id)+'">'+(ISEL.on&&UI.view==='voorraad'?'<input type="checkbox" style="width:22px;height:22px;flex:none;margin-top:13px" aria-label="'+esc(p.name)+' selecteren" data-change="invSelOne" data-id="'+esc(p.id)+'" '+(ISEL.ids[p.id]?'checked':'')+(r.ls.length?'':' disabled')+'>':'')+thumb(p)+'<div class="info"><div class="row nowrap between"><div style="min-width:0"><div class="name" data-act="product" data-id="'+esc(p.id)+'">'+esc(p.name)+(p.brand?' <span class="muted" style="font-weight:400">· '+esc(p.brand)+'</span>':'')+scoreChip(p)+'</div><div class="small muted">'+esc([p.category,p.sub].filter(Boolean).join(' › '))+'</div></div><div style="text-align:right"><div class="qty">'+esc(fmtQty(r.total,p.unit))+'</div>'+
     (r.level==='op'?'<span class="tag lv-expired">op</span>':r.level==='laag'?'<span class="tag lv-yellow">onder min. '+esc(fmtQty(p.minStock,p.unit))+'</span>':p.minStock?'<span class="small muted">min. '+esc(fmtQty(p.minStock,p.unit))+'</span>':'')+'</div></div>';
   if(r.ls.length){h+='<div class="lots">';r.ls.forEach((l,i)=>{const le=M.lotExpiry(l);h+='<span class="lotchip" data-act="product" data-id="'+esc(p.id)+'" title="Partij '+(i+1)+'">'+(i===0&&r.ls.length>1?'① ':'')+'<b>'+esc(fmtQty(l.qty,l.unit))+'</b> · '+esc(M.lotPlace(l))+(l.opened?' · geopend':'')+(l.freezeDate?' · ❄ '+fmtDate(l.freezeDate):'')+' · <span class="tag lv-'+le.level+'" style="padding:0 5px">'+(le.date?esc((TYPE_SHORT[le.type]||'')+' '+fmtDate(le.date)):'geen datum')+'</span>'+(l.needsCheck?' · ❓':'')+'</span>'});h+='</div>'}
   h+='</div><div class="qbtns">'+(first?'<button type="button" class="round" title="Gebruiken (FIFO)" aria-label="Gebruiken" data-act="useProduct" data-id="'+esc(p.id)+'">−</button>':'')+'<button type="button" class="round" title="Aanvullen / nieuwe partij" aria-label="Aanvullen" data-act="addLotFor" data-id="'+esc(p.id)+'">+</button></div></div>';return h}
@@ -1704,7 +1717,7 @@ A.invStatus=d=>{UI.inv.status=d.s;render()};
 A.product=d=>openProduct(d.id);
 function openProduct(pid){openModal({title:'Product',gid:'dialog-product',wide:true,live:true,body:()=>productDetail(pid),foot:()=>M.S.products[pid]?'<button type="button" class="btn danger" data-act="deleteProduct" data-id="'+esc(pid)+'">Product verwijderen</button><span class="grow"></span><button type="button" class="btn" data-act="toShop" data-id="'+esc(pid)+'">🛒 Op lijst</button><button type="button" class="btn" data-act="editProduct" data-id="'+esc(pid)+'">✎ Bewerken</button><button type="button" class="btn primary" data-act="addLotFor" data-id="'+esc(pid)+'">+ Nieuwe partij</button>':''})}
 function productDetail(pid){const p=M.S.products[pid];if(!p)return '<div class="empty">Dit product bestaat niet meer.</div>';const ls=M.fifoLots(pid);const tot=M.productTotal(pid);
-  let h='<div class="row nowrap" style="align-items:flex-start">'+thumb(p).replace('class="thumb"','class="thumb" style="width:72px;height:72px;flex-basis:72px;font-size:34px"')+'<div class="grow"><div style="font-size:20px;font-weight:600;line-height:1.25">'+esc(p.name)+'</div><div class="muted">'+esc([p.brand,p.category,p.sub].filter(Boolean).join(' · '))+'</div>'+
+  let h='<div class="row nowrap" style="align-items:flex-start"><div style="display:flex;flex-direction:column;align-items:center;gap:4px;flex:none">'+thumb(p).replace('class="thumb"','class="thumb" style="width:72px;height:72px;flex-basis:72px;font-size:34px"')+(p.photo?'':'<button type="button" class="btn sm ghost" style="padding:2px 8px" data-act="photoFind" data-id="'+esc(pid)+'" data-glean-id="product-photo-find">🖼 Zoek foto</button>')+'</div><div class="grow"><div style="font-size:20px;font-weight:600;line-height:1.25">'+esc(p.name)+'</div><div class="muted">'+esc([p.brand,p.category,p.sub].filter(Boolean).join(' · '))+'</div>'+
    '<div class="row small" style="margin-top:6px"><span class="tag">Totaal '+esc(fmtQty(tot,p.unit))+'</span>'+(p.brandRequired?'<span class="tag">🔒 Alleen dit merk</span>':'<span class="tag" title="Op je boodschappenlijst zonder merk">Soort: '+esc(M.kindLabel(p))+(M.kindMembers(pid).length>1?' · '+M.kindMembers(pid).length+' merken':'')+'</span>')+(p.minStock?'<span class="tag'+(M.productLevel(pid)?' lv-yellow':'')+'">Minimum '+esc(fmtQty(p.minStock,p.unit))+'</span>':'')+(p.packSize?'<span class="tag">Verpakking '+esc(fmtQty(p.packSize,p.packUnit))+'</span>':'')+(p.openShelfDays?'<span class="tag"'+(M.openShelfSrc(p)==='geschat'?' title="Geschat door Gemini. Pas aan via Bewerken als het etiket iets anders zegt."':p.openShelfNote?' title="'+esc(p.openShelfNote)+'"':'')+'>'+p.openShelfDays+' d houdbaar na opening'+({etiket:' · etiket',geschat:' · geschat'}[M.openShelfSrc(p)]||'')+'</span>':'')+(p.barcode?'<span class="tag mono">EAN '+esc(p.barcode)+'</span>':'')+'</div>'+(p.notes?'<div class="small" style="margin-top:6px">'+esc(p.notes)+'</div>':'')+(M.isMed(p)||M.productDomain(p)==='huishouden'?'':longDetail(p))+'</div></div>';h+=M.isMed(p)?medSection(p):M.productDomain(p)==='keuken'?healthSection(p):'';
   h+='<div><div class="row between"><div class="eyebrow">Voorraadpartijen · FIFO-volgorde</div>'+(ls.length?'<button type="button" class="btn sm" data-act="useProduct" data-id="'+esc(pid)+'">− Gebruiken (FIFO)</button>':'')+'</div>';
   if(!ls.length)h+='<div class="empty">Geen voorraad meer. '+(M.openShoppingFor(pid)?'Staat op je boodschappenlijst.':'')+'</div>';
@@ -1769,12 +1782,12 @@ A.toShop=d=>{const p=M.S.products[d.id];const it=M.shopItemFor(p.id);const ex=M.
 
 /* ---------- OPSLAGPLAATSEN ---------- */
 VIEW_RENDER.opslag=function(){const id=UI.params.id;if(id&&M.S.locations[id])return locationDetail(id);
-  let h='<div class="toolbar"><div class="grow muted small">Klik op een opslagplaats om de inhoud te bekijken.</div><button type="button" class="btn primary" data-act="editLocation">+ Opslagplaats toevoegen</button></div>'+locTiles(true);
+  let h='<div class="toolbar"><div class="grow muted small">Klik op een opslagplaats om de inhoud te bekijken. Daar kan je ook meerdere producten tegelijk verplaatsen (☑ Meerdere verplaatsen). Tik in de tabel hieronder op een pictogram om het te wijzigen.</div><button type="button" class="btn primary" data-act="editLocation">+ Opslagplaats toevoegen</button></div>'+locTiles(true);
   h+='<div class="card" style="margin-top:18px" data-glean-id="loc-beheer"><h2 class="panel-title">Beheer</h2><div class="tablewrap"><table class="t"><thead><tr><th>Naam</th><th>Type</th><th>Hoort bij</th><th>Producten</th><th>Bijna op</th><th>Bijna vervallen</th><th>Vervallen</th><th></th></tr></thead><tbody>';
-  const ls=M.locations();ls.forEach((l,i)=>{const s=M.locStats(l.id);h+='<tr data-glean-id="locrow-'+esc(l.id)+'"><td>'+esc(l.icon||'')+' '+esc(l.name)+'</td><td>'+esc((LOCATION_TYPES.find(t=>t[0]===l.type)||['',''])[1])+(M.locSlots(l.id).length?' · '+plural(M.locSlots(l.id).length,'vak','vakken'):'')+'</td><td class="small">'+locDomBadges(l)+'</td><td>'+s.products+'</td><td>'+s.low+'</td><td>'+s.soon+'</td><td>'+s.expired+'</td><td style="white-space:nowrap"><button type="button" class="btn sm ghost" data-act="locOrder" data-id="'+esc(l.id)+'" data-dir="-1" '+(i===0?'disabled':'')+' aria-label="Omhoog">↑</button><button type="button" class="btn sm ghost" data-act="locOrder" data-id="'+esc(l.id)+'" data-dir="1" '+(i===ls.length-1?'disabled':'')+' aria-label="Omlaag">↓</button><button type="button" class="btn sm" data-act="editLocation" data-id="'+esc(l.id)+'">Bewerken</button><button type="button" class="btn sm danger" data-act="deleteLocation" data-id="'+esc(l.id)+'">Verwijderen</button></td></tr>'});
+  const ls=M.locations();ls.forEach((l,i)=>{const s=M.locStats(l.id);h+='<tr data-glean-id="locrow-'+esc(l.id)+'"><td class="nowrap"><button type="button" class="btn sm ghost" style="font-size:20px;padding:2px 8px;min-width:44px" data-act="locIconQuick" data-id="'+esc(l.id)+'" title="Pictogram wijzigen" aria-label="Pictogram van '+esc(l.name)+' wijzigen">'+esc(l.icon||'📦')+'</button> '+esc(l.name)+'</td><td>'+esc((LOCATION_TYPES.find(t=>t[0]===l.type)||['',''])[1])+(M.locSlots(l.id).length?' · '+plural(M.locSlots(l.id).length,'vak','vakken'):'')+'</td><td class="small">'+locDomBadges(l)+'</td><td>'+s.products+'</td><td>'+s.low+'</td><td>'+s.soon+'</td><td>'+s.expired+'</td><td style="white-space:nowrap"><button type="button" class="btn sm ghost" data-act="locOrder" data-id="'+esc(l.id)+'" data-dir="-1" '+(i===0?'disabled':'')+' aria-label="Omhoog">↑</button><button type="button" class="btn sm ghost" data-act="locOrder" data-id="'+esc(l.id)+'" data-dir="1" '+(i===ls.length-1?'disabled':'')+' aria-label="Omlaag">↓</button><button type="button" class="btn sm" data-act="editLocation" data-id="'+esc(l.id)+'">Bewerken</button><button type="button" class="btn sm danger" data-act="deleteLocation" data-id="'+esc(l.id)+'">Verwijderen</button></td></tr>'});
   return h+'</tbody></table></div></div>'};
 function locationDetail(id){const l=M.S.locations[id];const s=M.locStats(id);const lc=(M.state().locChecked||{})[id];
-  let h='<div class="toolbar"><button type="button" class="btn ghost" data-act="go" data-view="opslag">← Alle opslagplaatsen</button><span class="grow"></span><button type="button" class="btn" data-act="markChecked" data-id="'+esc(id)+'">✓ Voorraadcontrole afgerond</button><button type="button" class="btn'+(LSEL.loc===id?' primary':'')+'" data-act="locSelToggle" data-id="'+esc(id)+'" data-glean-id="loc-select-toggle">'+(LSEL.loc===id?'✕ Stoppen met selecteren':'☑ Meerdere verplaatsen')+'</button><button type="button" class="btn" data-act="editLocation" data-id="'+esc(id)+'">Bewerken</button><button type="button" class="btn primary" data-act="scanTo" data-loc="'+esc(id)+'">📷 Scan naar deze plek</button></div>';
+  let h='<div class="toolbar"><button type="button" class="btn ghost" data-act="go" data-view="opslag">← Alle opslagplaatsen</button><button type="button" class="btn" data-act="locIconQuick" data-id="'+esc(id)+'" title="Pictogram wijzigen" data-glean-id="loc-icon-btn"><span style="font-size:18px">'+esc(l.icon||'📦')+'</span> Pictogram</button><span class="grow"></span><button type="button" class="btn" data-act="markChecked" data-id="'+esc(id)+'">✓ Voorraadcontrole afgerond</button><button type="button" class="btn'+(LSEL.loc===id?' primary':'')+'" data-act="locSelToggle" data-id="'+esc(id)+'" data-glean-id="loc-select-toggle">'+(LSEL.loc===id?'✕ Stoppen met selecteren':'☑ Meerdere verplaatsen')+'</button><button type="button" class="btn" data-act="editLocation" data-id="'+esc(id)+'">Bewerken</button><button type="button" class="btn primary" data-act="scanTo" data-loc="'+esc(id)+'">📷 Scan naar deze plek</button></div>';
   h+='<div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">'+[['products',s.products,'Verschillende producten'],['total',esc(s.totalLabel),'Totale voorraad'],['low',s.low,'Bijna op'],['soon',s.soon,'Naderende vervaldatum'],['expired',s.expired,'Vervallen']].map(x=>'<div class="stat'+((x[0]==='expired'||x[0]==='low'||x[0]==='soon')&&x[1]>0?' alert':'')+'" data-glean-id="lockpi-'+x[0]+'"><div class="v" style="'+(x[0]==='total'?'font-size:18px;font-weight:500':'')+'">'+x[1]+'</div><div class="l">'+x[2]+'</div></div>').join('')+'</div>';
   h+='<div class="small muted" style="margin:-8px 0 12px">'+(lc?'Laatst gecontroleerd op '+fmtDate(lc):'Nog niet gecontroleerd')+'</div>';
   const lots=M.lotsIn(id).sort((a,b)=>M.fifoCmp(a,b));if(!lots.length)return h+'<div class="card empty">Deze opslagplaats is leeg.</div>';
@@ -1807,12 +1820,7 @@ A.locSelGroup=d=>{const sl=d.slot||'';const ss=M.locSlots(LSEL.loc);M.lotsIn(LSE
 A.lsTo=(d,el)=>{LSEL.to=el.value;LSEL.slot='';render()};
 A.lsSlot=(d,el)=>{LSEL.slot=el.value;render()};
 A.lsFz=(d,el)=>{LSEL.fz=!!el.checked;render()};
-A.locBulkMove=()=>{const to=LSEL.to,slot=LSEL.slot||'';if(!M.S.locations[to])throw new Error('Kies waar de producten naartoe moeten.');
-  const ids=M.lotsIn(LSEL.loc).filter(x=>LSEL.ids[x.id]).map(x=>x.id);if(!ids.length)throw new Error('Vink eerst de producten aan die je wil verplaatsen.');
-  const todo=ids.filter(k=>{const l=M.S.lots[k];return !(l.locationId===to&&(l.slot||'')===slot)});if(!todo.length)throw new Error('De aangevinkte producten liggen al op die plaats.');
-  const fz=M.isFreezer(to)&&LSEL.fz;const dest=M.locName(to)+(slot?' · '+slot:'');
-  withUndo(plural(todo.length,'item','items')+' verplaatst naar '+dest+'.',()=>M.tx(()=>todo.forEach(k=>{const l=M.S.lots[k];if(!l)return;const p=M.S.products[l.productId]||{};const o={slot};if(fz&&!l.freezeDate){o.freezeNow=true;o.newExpiry=freezeSuggest(p)}M.moveLot(k,to,null,o)})));
-  LSEL.ids={};render()};
+A.locBulkMove=()=>{const ids=M.lotsIn(LSEL.loc).filter(x=>LSEL.ids[x.id]).map(x=>x.id);if(!M.S.locations[LSEL.to])throw new Error('Kies waar de producten naartoe moeten.');moveLotsTo(ids,LSEL.to,LSEL.slot||'',LSEL.fz);LSEL.ids={};render()};
 /* Vakken in het scanformulier, het verplaatsvenster en Partij bewerken. */
 function cfSlotsHtml(p){const ss=p.locationId?M.locSlots(p.locationId):[];if(!ss.length)return '<input type="hidden" name="slot" value="">';const cur=ss.includes(p.slot)?p.slot:'';
   return '<div class="row small" style="margin-top:8px;flex-wrap:wrap;gap:6px" data-glean-id="cf-slots"><span class="muted">Vak:</span>'+ss.map(x=>'<button type="button" class="chip" aria-pressed="'+(cur===x)+'" data-act="cfSlot" data-v="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div><input type="hidden" name="slot" value="'+esc(cur)+'">'}
@@ -1849,6 +1857,214 @@ A.saveLocation=d=>{const f=formData($('.modal'));const domains=DOMAINS.map(x=>x[
 A.deleteLocation=d=>{const l=M.S.locations[d.id];const n=M.lotsIn(d.id).length;const others=M.locations().filter(x=>x.id!==d.id);if(!others.length)throw new Error('Je hebt minstens één opslagplaats nodig.');
   openModal({title:'Opslagplaats verwijderen',gid:'dialog-delete-location',body:'<p style="margin:0">"'+esc(l.name)+'" verwijderen?</p>'+(n?'<div class="field"><label>Verplaats de '+n+' partij(en) naar</label><select id="dl-to" class="inp">'+sel(others[0].id,others.map(x=>[x.id,x.name]))+'</select></div>':''),foot:'<button type="button" class="btn" data-act="closeModal">Annuleren</button><button type="button" class="btn danger" data-act="deleteLocationOk" data-id="'+esc(d.id)+'">Verwijderen</button>'})};
 A.deleteLocationOk=d=>{const to=$('#dl-to')?$('#dl-to').value:null;const name=M.locName(d.id);M.deleteLocation(d.id,to);closeModal();if(UI.params.id===d.id)go('opslag');toast('"'+name+'" verwijderd.')};
+
+/* ---------- MEERDERE PRODUCTEN VERPLAATSEN (Mijn voorraad) ----------
+   Vink producten aan in de lijst; alle partijen van die producten (binnen de gekozen opslagplaats-filter) verhuizen samen. */
+const ISEL={on:false,ids:{},vis:[],to:'',slot:'',fz:true};
+function moveLotsTo(ids,to,slot,fz){if(!M.S.locations[to])throw new Error('Kies waar de producten naartoe moeten.');if(!ids.length)throw new Error('Vink eerst de producten aan die je wil verplaatsen.');
+  const todo=ids.filter(k=>{const l=M.S.lots[k];return l&&!(l.locationId===to&&(l.slot||'')===(slot||''))});if(!todo.length)throw new Error('De aangevinkte producten liggen al op die plaats.');
+  const doFz=M.isFreezer(to)&&fz;const dest=M.locName(to)+(slot?' · '+slot:'');
+  withUndo(plural(todo.length,'item','items')+' verplaatst naar '+dest+'.',()=>M.tx(()=>todo.forEach(k=>{const l=M.S.lots[k];if(!l)return;const p=M.S.products[l.productId]||{};const o={slot:slot||''};if(doFz&&!l.freezeDate){o.freezeNow=true;o.newExpiry=freezeSuggest(p)}M.moveLot(k,to,null,o)})));
+  return todo.length}
+function invSelLots(){const f=UI.inv||{};return ISEL.vis.filter(pid=>ISEL.ids[pid]&&M.S.products[pid]).flatMap(pid=>M.fifoLots(pid).filter(l=>!f.loc||l.locationId===f.loc))}
+function invBulkBar(){const n=ISEL.vis.filter(pid=>ISEL.ids[pid]).length;const lots=invSelLots();const tg=M.locations();
+  if(!tg.some(x=>x.id===ISEL.to))ISEL.to=(tg[0]||{}).id||'';const ss=ISEL.to?M.locSlots(ISEL.to):[];if(!ss.includes(ISEL.slot))ISEL.slot='';
+  const fzN=M.isFreezer(ISEL.to)?lots.filter(l=>!l.freezeDate&&l.locationId!==ISEL.to).length:0;
+  return '<div class="card" data-glean-id="inv-bulk" style="position:sticky;top:0;z-index:5;margin-bottom:12px"><div class="row" style="flex-wrap:wrap;gap:10px;align-items:flex-end">'+
+    '<div class="grow"><div><b>'+n+'</b> '+(n===1?'product':'producten')+' aangevinkt'+(n?' · '+plural(lots.length,'partij','partijen'):'')+'</div><div class="row" style="gap:4px;margin-top:4px"><button type="button" class="btn sm ghost" data-act="invSelAll" data-v="1">Alles in de lijst</button><button type="button" class="btn sm ghost" data-act="invSelAll" data-v="0">Niets</button></div></div>'+
+    '<div class="field" style="margin:0"><label for="is-to">Naar</label><select id="is-to" class="inp" data-change="isTo">'+sel(ISEL.to,tg.map(x=>[x.id,(x.icon?x.icon+' ':'')+x.name]))+'</select></div>'+
+    (ss.length?'<div class="field" style="margin:0"><label for="is-slot">Vak</label><select id="is-slot" class="inp" data-change="isSlot">'+sel(ISEL.slot,[['','— geen vak —']].concat(ss.map(x=>[x,x])))+'</select></div>':'')+
+    '<button type="button" class="btn primary" data-act="invBulkMove"'+(lots.length?'':' disabled')+' data-glean-id="inv-bulk-move">⇄ Verplaats '+plural(lots.length,'partij','partijen')+'</button></div>'+
+    (fzN?'<label class="check" style="margin-top:8px"><input type="checkbox" data-change="isFz" '+(ISEL.fz?'checked':'')+'> '+plural(fzN,'partij is','partijen zijn')+' nog niet ingevroren: invriesdatum vandaag en gebruiksdatum volgens de diepvriestermijn</label>':'')+
+    '<div class="hint" style="margin-top:6px">Tip: kies bovenaan eerst een opslagplaats om alleen wat daar ligt te verplaatsen.</div></div>'}
+A.invSelToggle=()=>{ISEL.on=!ISEL.on;ISEL.ids={};render()};
+A.invSelOne=(d,el)=>{ISEL.ids[d.id]=!!el.checked;render()};
+A.invSelAll=d=>{ISEL.ids={};if(d.v==='1'){const f=UI.inv||{};ISEL.vis.forEach(pid=>{if(M.fifoLots(pid).some(l=>!f.loc||l.locationId===f.loc))ISEL.ids[pid]=true})}render()};
+A.isTo=(d,el)=>{ISEL.to=el.value;ISEL.slot='';render()};
+A.isSlot=(d,el)=>{ISEL.slot=el.value;render()};
+A.isFz=(d,el)=>{ISEL.fz=!!el.checked;render()};
+A.invBulkMove=()=>{moveLotsTo(invSelLots().map(l=>l.id),ISEL.to,ISEL.slot||'',ISEL.fz);ISEL.ids={};render()};
+
+/* ---------- Pictogram van een opslagplaats snel wijzigen ---------- */
+A.locIconQuick=d=>{const l=M.S.locations[d.id];if(!l)return;const cur=l.icon||LOC_TYPE_ICON[l.type]||'📦';
+  openModal({title:'Pictogram: '+l.name,gid:'dialog-loc-icon',body:'<div class="row" style="flex-wrap:wrap;gap:4px" data-glean-id="loc-icon-quick">'+LOC_ICONS.map(e=>'<button type="button" class="chip" style="font-size:22px;min-width:46px;justify-content:center" aria-label="Pictogram '+e+'" aria-pressed="'+(e===cur)+'" data-act="locIconSet" data-id="'+esc(l.id)+'" data-v="'+e+'">'+e+'</button>').join('')+'</div>'+
+    '<div class="field" style="margin-top:12px"><label for="lq-own">Of typ een eigen emoji</label><div class="row nowrap"><input id="lq-own" class="inp" style="max-width:120px" maxlength="8" value="'+esc(LOC_ICONS.includes(cur)?'':cur)+'" data-enter="locIconOwn" data-id="'+esc(l.id)+'"><button type="button" class="btn" data-act="locIconOwn" data-id="'+esc(l.id)+'">Gebruiken</button></div></div>',
+    foot:'<button type="button" class="btn" data-act="closeModal">Sluiten</button>'})};
+function locIconSave(id,v){const l=M.S.locations[id];v=String(v||'').trim().slice(0,8);if(!l||!v)throw new Error('Kies een pictogram.');M.tx(()=>M.put('locations',Object.assign({},l,{icon:v,updatedAt:nowISO()})));closeModal();toast('Pictogram van "'+l.name+'" gewijzigd.')}
+A.locIconSet=d=>locIconSave(d.id,d.v);
+A.locIconOwn=d=>locIconSave(d.id,($('#lq-own')||{}).value);
+
+/* ---------- PRODUCTFOTO'S ZOEKEN ----------
+   Automatisch: de open productdatabanken (eerst op barcode, dan op naam) en Wikimedia Commons, zonder sleutel.
+   Met AI bekijkt Gemini (via je Google-script) de gevonden foto's en duidt per product de best passende aan. Niets wordt bewaard zonder jouw goedkeuring.
+   Manueel: één tik naar Google Afbeeldingen, daarna een foto plakken (of het adres ervan), een bestand kiezen of zelf fotograferen.
+   Waarom niet automatisch in Google zelf? Google laat nieuwe gebruikers niet meer toe op zijn zoek-API (stopt op 1-1-2027)
+   en Gemini met Google Zoeken is niet gratis voor de Gemini 3-modellen. */
+const PH_MAX=320;
+const PHA={step:'start',dom:null,empty:false,run:false,stop:false,done:0,total:0,rows:[],ai:'',aiNote:''};
+const PHM={list:[],i:0,single:false,cands:{},busy:'',added:0,url:'',from:'start'};
+const PH_GAP={search:3500,code:700,commons:700};const phLast={};
+function phDom(){return PHA.dom==null?(UI.dom||''):PHA.dom}
+function phTodo(dom,empty){return M.products().filter(p=>!p.photo&&!p.photoSkip&&(!dom||M.productDomain(p)===dom)&&(empty||M.lotsOf(p.id).length)).sort((a,b)=>String(a.name).localeCompare(String(b.name)))}
+function phQuery(p){const n=String(p.name||'').trim(),b=String(p.brand||'').trim();return b&&!norm(n).includes(norm(b))?b+' '+n:n}
+function phGoogle(p){return 'https://www.google.com/search?udm=2&hl=nl&q='+encodeURIComponent(phQuery(p))}
+async function phWait(k){const now=Date.now();const t=Math.max(0,(phLast[k]||0)+PH_GAP[k]-now);phLast[k]=now+t;if(t)await new Promise(r=>setTimeout(r,t))}
+function phAdd(list,c){if(!c||!c.url||!/^https:\/\//i.test(c.url)||list.length>=8||list.some(x=>x.url===c.url))return false;c.k=String.fromCharCode(65+list.length);list.push(c);return true}
+async function phByCode(p){const code=String(p.barcode||'').replace(/\D/g,'');if(!/^\d{8,14}$/.test(code))return null;const dom=M.productDomain(p);
+  const order=dom==='huishouden'?[[fetchOPF,'Open Products Facts'],[fetchOBF,'Open Beauty Facts'],[fetchOFF,'Open Food Facts']]:dom==='badkamer'||dom==='medicijnen'?[[fetchOBF,'Open Beauty Facts'],[fetchOFF,'Open Food Facts'],[fetchOPF,'Open Products Facts']]:[[fetchOFF,'Open Food Facts'],[fetchOBF,'Open Beauty Facts'],[fetchOPF,'Open Products Facts']];
+  for(const [f,name] of order){await phWait('code');let r=null;try{r=await f(code,{ms:6000,relayMs:12000,noRetry:true,quiet:true})}catch(e){r=null}
+    if(r&&r.status==='ok'&&r.data){if(r.data.photo)return {url:r.data.photo,title:[r.data.name,r.data.brand].filter(Boolean).join(' · '),src:name+' (barcode)',sure:true};return null}}
+  return null}
+async function phByName(p,q,list,n){if(!q||M.productDomain(p)==='medicijnen')return;const dom=M.productDomain(p);const db=domDb(dom);let ps=[];
+  for(const be of [true,false]){await phWait('search');try{const r=await offNameSearch(q,1,be,dom);ps=(r&&r.products||[]).filter(x=>x.image_front_small_url||x.image_front_url)}catch(e){ps=[]}if(ps.length)break}
+  ps.slice(0,n||3).forEach(x=>phAdd(list,{url:x.image_front_small_url||x.image_front_url,title:[x.product_name,x.brands,x.quantity].filter(Boolean).join(' · '),src:db.name}))}
+async function phCommons(q,list,n){if(!q||n<=0)return;await phWait('commons');
+  const url='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url%7Cmime&iiurlwidth=320';
+  let r=null;try{r=await netGet(url,{ms:7000,relayMs:12000,noRetry:true,quiet:true,label:'Wikimedia Commons'})}catch(e){return}
+  if(!r||r.status!=='ok'||!r.json||!r.json.query)return;
+  Object.values(r.json.query.pages||{}).sort((a,b)=>(a.index||0)-(b.index||0)).forEach(pg=>{const ii=(pg.imageinfo||[])[0];if(n<=0||!ii||!ii.thumburl||!/^image\/(jpeg|png|webp)$/.test(ii.mime||''))return;
+    if(phAdd(list,{url:ii.thumburl,title:String(pg.title||'').replace(/^File:/,'').replace(/\.[a-z0-9]+$/i,'').replace(/[_]+/g,' '),src:'Wikimedia Commons'}))n--})}
+async function phFind(p,o){o=o||{};const list=o.into||[];if(!o.noCode){const c=await phByCode(p);if(c)phAdd(list,c)}
+  const generic=!p.brand||M.productDomain(p)==='medicijnen';
+  if(list.length<4)await phByName(p,o.q||phQuery(p),list,3);
+  if(list.length<4||generic||o.qEn)await phCommons(o.qEn||p.name,list,generic||o.qEn?3:2);
+  return list}
+/* AI-controle via het Google-script: per aanvraag tot 8 producten met elk tot 4 foto's. */
+async function phAiCheck(rows){const items=rows.map(r=>{const p=M.S.products[r.pid]||{};return {id:r.pid,name:p.name||'',brand:p.brand||'',category:[p.category,p.sub].filter(Boolean).join(' / '),qty:p.packSize?(p.packSize+' '+(p.packUnit||'')):'',domain:M.productDomain(p),cands:(r.send||r.cands).slice(0,4).map(c=>({k:c.k,url:c.url,title:c.title||'',src:c.src||''}))}});
+  return Sync.call('aiPhoto',{items},null,150000)}
+function phPickOf(r,a){const sure=r.cands.find(c=>c.sure);if(!a)return sure?sure.k:'';if(a.keuze&&r.cands.some(c=>c.k===a.keuze)&&a.zekerheid!=='laag')return a.keuze;if(sure&&!(a.zekerheid==='hoog'&&!a.keuze))return sure.k;return ''}
+function phAiErr(e){const m=(e&&e.message)||String(e||'');if(/Onbekende actie/i.test(m)){PHA.ai='oud';PHA.aiNote='Je Google-script kent de AI-fotocontrole nog niet: vervang Code.gs door versie 18 en publiceer een nieuwe versie. Tot dan duid ik alleen de foto’s via de barcode aan.'}
+  else if(e&&(e.code==='limit'||e.code==='nokey')){PHA.ai='uit';PHA.aiNote=m+' Tot dan duid ik alleen de foto’s via de barcode aan.'}else PHA.aiNote='De AI was even niet bereikbaar ('+m+'). Kies voor deze producten zelf.'}
+async function phAiBatch(b){let j=null;if(PHA.ai==='aan'){b.forEach(r=>r.state='ai');phPaint();try{j=await phAiCheck(b)}catch(e){phAiErr(e)}}
+  const res={};(j&&j.items||[]).forEach(x=>{res[x.id]=x});if(j&&j.max)PHA.aiUse='AI-aanvraag '+j.used+'/'+j.max+' vandaag';
+  const again=[];
+  for(const r of b){const a=res[r.pid]||null;r.ai=a;r.pick=phPickOf(r,a);
+    const p=M.S.products[r.pid];
+    if(a&&!r.pick&&(a.zoekNl||a.zoekEn)&&p&&!PHA.stop){r.state='zoeken';phPaint();const before=r.cands.length;try{await phFind(p,{noCode:true,q:a.zoekNl||'',qEn:a.zoekEn||'',into:r.cands})}catch(e){}if(r.cands.length>before){r.send=r.cands.slice(before);again.push(r)}}
+    r.state='klaar'}
+  if(again.length&&PHA.ai==='aan'&&!PHA.stop){again.forEach(r=>r.state='ai');phPaint();let j2=null;try{j2=await phAiCheck(again)}catch(e){phAiErr(e)}
+    const res2={};(j2&&j2.items||[]).forEach(x=>{res2[x.id]=x});if(j2&&j2.max)PHA.aiUse='AI-aanvraag '+j2.used+'/'+j2.max+' vandaag';
+    again.forEach(r=>{const a=res2[r.pid];if(a){r.ai=a;r.pick=phPickOf(r,a)}delete r.send;r.state='klaar'})}
+  phPaint()}
+async function phRun(){if(PHA.run)return;const list=phTodo(phDom(),PHA.empty);if(!list.length)throw new Error('Alle producten in deze selectie hebben al een foto.');
+  Object.assign(PHA,{step:'auto',run:true,stop:false,done:0,total:list.length,rows:[],ai:aiPaired()?'aan':'uit',aiNote:aiPaired()?'':'Geen Google-script gekoppeld: zonder AI-controle staan alleen de foto’s via de barcode al aangeduid.',aiUse:''});phPaint();
+  let batch=[];
+  try{for(const p of list){if(PHA.stop)break;const row={pid:p.id,cands:[],pick:'',state:'zoeken',ai:null};PHA.rows.push(row);phPaint();
+      try{await phFind(p,{into:row.cands})}catch(e){}
+      row.state='wacht';PHA.done++;batch.push(row);if(batch.length>=6){const b=batch;batch=[];await phAiBatch(b)}phPaint()}
+    if(batch.length)await phAiBatch(batch)}
+  finally{PHA.run=false;PHA.rows.forEach(r=>{if(r.state!=='klaar'){r.state='klaar';if(!r.pick)r.pick=phPickOf(r,r.ai)}});phPaint()}}
+let phT=0;function phPaint(){if(phT)return;phT=setTimeout(()=>{phT=0;const m=Modals[Modals.length-1];if(m&&(m.gid==='dialog-photos'||m.gid==='dialog-photo-one'))paintModal()},60)}
+function phOpenRows(){return PHA.rows.filter(r=>{const p=M.S.products[r.pid];return p&&!p.photo&&!p.photoSkip})}
+function phTile(c,on,act,pid){return '<button type="button" class="ph-tile" aria-pressed="'+on+'" data-act="'+act+'" data-id="'+esc(pid)+'" data-k="'+esc(c.k)+'" title="'+esc((c.title?c.title+' · ':'')+c.src)+'" aria-label="Foto '+esc(c.k)+(c.title?': '+esc(c.title):'')+'"><img src="'+esc(c.url)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'broken\')"><span class="ph-k">'+esc(c.k)+(c.sure?' · barcode':'')+'</span></button>'}
+function phAiBadge(r){if(r.state==='ai')return '<span class="tag lv-info">✨ AI bekijkt…</span>';const a=r.ai;if(!a)return '';const t=a.reden?' title="'+esc(a.reden)+'"':'';
+  if(a.keuze)return a.zekerheid==='laag'?'<span class="tag lv-yellow"'+t+'>✨ AI twijfelt: '+esc(a.keuze)+'?</span>':'<span class="tag lv-ok"'+t+'>✨ AI kiest '+esc(a.keuze)+(a.zekerheid==='middel'?' (waarschijnlijk)':'')+'</span>';
+  return '<span class="tag"'+t+'>✨ AI: geen passende foto</span>'}
+function phStartHtml(){const dom=phDom();const list=phTodo(dom,PHA.empty);const skipped=M.products().filter(p=>p.photoSkip&&!p.photo).length;const ai=aiPaired();
+  let h='<div class="row" style="flex-wrap:wrap;gap:6px" data-glean-id="ph-domains">'+[['','Alles']].concat(DOMAINS.map(x=>[x[0],x[2]+' '+x[1]])).map(x=>'<button type="button" class="chip" aria-pressed="'+(dom===x[0])+'" data-act="phDom" data-v="'+x[0]+'">'+esc(x[1])+' <span class="muted">'+phTodo(x[0],PHA.empty).length+'</span></button>').join('')+'</div>'+
+   '<label class="check small" style="margin-top:8px"><input type="checkbox" data-change="phEmpty" '+(PHA.empty?'checked':'')+'> Ook producten die nu op zijn</label>'+
+   '<div style="font-size:22px;font-weight:600;margin:14px 0 4px" data-glean-id="ph-count">'+plural(list.length,'product','producten')+' zonder foto</div>';
+  if(!list.length)h+='<div class="empty">Alles heeft al een foto. 📸</div>';
+  else h+='<div class="ph-opts"><button type="button" class="ph-opt" data-act="phAuto" data-glean-id="ph-auto"><span class="ph-ico">✨</span><b>Automatisch zoeken'+(ai?' met AI':'')+'</b><span class="small muted">'+(ai?'Ik zoek in de open productdatabanken en op Wikimedia Commons. Gemini bekijkt de gevonden foto’s en duidt per product de best passende aan. Jij keurt goed: zonder jouw ok wordt niets bewaard.':'Ik zoek in de open productdatabanken en op Wikimedia Commons. Zonder gekoppeld Google-script is er geen AI-controle: alleen de foto’s via de barcode staan al aangeduid.')+'</span></button>'+
+     '<button type="button" class="ph-opt" data-act="phManualAll" data-glean-id="ph-manual"><span class="ph-ico">📝</span><b>Lijstje afwerken</b><span class="small muted">Eén product per keer. Met één tik zoek je op Google Afbeeldingen; kopieer daar een foto en plak ze hier. Of kies een voorstel, een bestand of een eigen foto.</span></button></div>'+
+     '<div class="hint">Allebei? Begin automatisch en kies daarna <b>Rest manueel afwerken</b> voor wat niet gevonden werd.</div>';
+  if(skipped)h+='<div class="small muted" style="margin-top:10px">'+plural(skipped,'product staat','producten staan')+' op "niet meer vragen". <a href="#" data-act="phUnskip">Toch weer tonen</a></div>';
+  if(PHA.rows.length&&!PHA.run)h+='<div class="note" style="margin-top:10px">Er staan nog voorstellen van je vorige zoekronde klaar. <a href="#" data-act="phToAuto">Bekijken</a></div>';
+  return h}
+function phAutoHtml(){const rows=phOpenRows();const picked=rows.filter(r=>r.pick).length;const pct=PHA.total?Math.round(PHA.done/PHA.total*100):0;
+  let h='<div data-glean-id="ph-progress"><div class="row between small"><span>'+(PHA.run?'<b>Zoeken…</b> ':'<b>'+(PHA.stop?'Gestopt.':'Klaar met zoeken.')+'</b> ')+PHA.done+' van '+PHA.total+' bekeken · <b>'+picked+'</b> aangeduid</span><span class="muted">'+(PHA.ai==='aan'?'✨ Gemini kijkt mee'+(PHA.aiUse?' · '+esc(PHA.aiUse):''):'zonder AI')+'</span></div><div class="progress" style="margin-top:6px"><i style="width:'+pct+'%"></i></div></div>'+
+   (PHA.aiNote?'<div class="note warn small" style="margin-top:8px">'+esc(PHA.aiNote)+'</div>':'')+
+   '<div class="hint" style="margin:8px 0">Tik op een foto om ze aan of uit te duiden. Niets wordt bewaard tot je op <b>Goedkeuren</b> tikt.</div>';
+  if(!rows.length)return h+'<div class="empty">'+(PHA.run?'Even geduld…':'Geen voorstellen meer over.')+'</div>';
+  h+='<div class="ph-list">';rows.forEach(r=>{const p=M.S.products[r.pid];
+    h+='<div class="ph-row" data-glean-id="ph-row-'+esc(r.pid)+'"><div class="ph-head"><div class="grow" style="min-width:0"><div style="font-weight:600">'+esc(p.name)+'</div><div class="small muted">'+esc([p.brand,p.category].filter(Boolean).join(' · '))+'</div></div>'+phAiBadge(r)+'</div>'+
+      '<div class="ph-tiles">'+(r.state==='zoeken'?'<span class="small muted">zoeken…</span>':r.cands.length?r.cands.map(c=>phTile(c,r.pick===c.k,'phPick',r.pid)).join(''):'<span class="small muted">Niets gevonden in de open databanken.</span>')+'</div>'+
+      '<div class="row" style="gap:4px;margin-top:6px"><button type="button" class="btn sm" data-act="phOne" data-id="'+esc(r.pid)+'">🔎 Zelf zoeken</button>'+(r.pick?'<button type="button" class="btn sm ghost" data-act="phPick" data-id="'+esc(r.pid)+'" data-k="">Geen van deze</button>':'')+'<button type="button" class="btn sm ghost" data-act="phNever" data-id="'+esc(r.pid)+'">Niet meer vragen</button></div></div>'});
+  return h+'</div>'}
+function phCur(){return PHM.list[PHM.i]}
+function phManualHtml(){const S=PHM;if(!S.list.length)return '<div class="empty">Geen producten in dit lijstje.</div>';
+  while(S.i<S.list.length&&(!M.S.products[phCur()]||(!S.single&&(M.S.products[phCur()].photo||M.S.products[phCur()].photoSkip))))S.i++;
+  if(S.i>=S.list.length)return '<div class="empty" data-glean-id="ph-done">🎉 Lijstje afgewerkt. '+plural(S.added,'foto','foto’s')+' toegevoegd.</div>';
+  const pid=phCur();const p=M.S.products[pid];let c=S.cands[pid];if(c===undefined){S.cands[pid]=null;c=null;phSearchFor(pid)}
+  let h=(S.single?'':'<div class="row between small muted" data-glean-id="ph-step"><span>Product <b>'+(S.i+1)+'</b> van '+S.list.length+'</span><span>'+plural(S.added,'foto','foto’s')+' toegevoegd</span></div><div class="progress" style="margin:6px 0 12px"><i style="width:'+Math.round(S.i/S.list.length*100)+'%"></i></div>')+
+   '<div class="row nowrap" style="align-items:center">'+thumb(p).replace('class="thumb"','class="thumb" style="width:64px;height:64px;flex-basis:64px;font-size:30px"')+'<div class="grow" style="min-width:0"><div style="font-size:19px;font-weight:600;line-height:1.25">'+esc(p.name)+'</div><div class="small muted">'+esc([p.brand,p.category,p.sub].filter(Boolean).join(' · '))+(p.barcode?' · <span class="mono">'+esc(p.barcode)+'</span>':'')+'</div></div></div>';
+  h+='<div class="eyebrow" style="margin-top:14px">Voorstellen</div><div class="ph-tiles" data-glean-id="ph-cands">'+(c===null?'<span class="small muted">Voorstellen zoeken in de open databanken…</span>':c.length?c.map(x=>phTile(x,false,'phUseCand',pid)).join(''):'<span class="small muted">Geen voorstellen gevonden. Zoek hieronder op Google.</span>')+'</div>'+(c&&c.length?'<div class="hint">Tik op een foto om ze meteen te gebruiken.</div>':'');
+  h+='<div class="eyebrow" style="margin-top:14px">Zelf zoeken op Google</div><div class="row"><a class="btn primary" href="'+esc(phGoogle(p))+'" target="_blank" rel="noopener" data-glean-id="ph-google">🔎 Zoek op Google Afbeeldingen</a><button type="button" class="btn" data-act="phPaste" data-glean-id="ph-paste">📋 Plak foto</button></div>'+
+   '<div class="hint" style="margin-top:6px"><b>Op je gsm:</b> hou de foto in Google lang ingedrukt › <b>Afbeelding kopiëren</b> (of <b>Adres van afbeelding kopiëren</b>), kom terug en tik op <b>Plak foto</b>. <b>Op een computer:</b> rechtsklik › Afbeelding kopiëren, dan hier Ctrl+V.</div>'+
+   '<div class="field" style="margin-top:10px"><label for="ph-url">Of plak het adres van de afbeelding</label><div class="row nowrap"><input id="ph-url" class="inp" inputmode="url" autocomplete="off" placeholder="https://…" value="'+esc(S.url)+'" data-input="phUrlIn" data-enter="phUrlOk"><button type="button" class="btn" data-act="phUrlOk">Gebruiken</button></div></div>'+
+   '<div class="row" style="margin-top:4px"><label class="btn sm" style="cursor:pointer">📁 Bestand kiezen<input type="file" accept="image/*" hidden data-change="phFile"></label><label class="btn sm" style="cursor:pointer">📷 Zelf fotograferen<input type="file" accept="image/*" capture="environment" hidden data-change="phFile"></label></div>'+
+   (S.busy?'<div class="note" style="margin-top:10px" role="status">'+esc(S.busy)+'</div>':'');
+  return h}
+async function phSearchFor(pid){const p=M.S.products[pid];if(!p){PHM.cands[pid]=[];return}let list=[];try{list=await phFind(p)}catch(e){list=[]}PHM.cands[pid]=list;phPaint();
+  const nx=PHM.list[PHM.list.indexOf(pid)+1];if(!PHM.single&&nx&&PHM.cands[nx]===undefined&&M.S.products[nx]){PHM.cands[nx]=null;phSearchFor(nx)}}
+function phManualFoot(){const S=PHM;const done=!S.list.length||S.i>=S.list.length;
+  if(S.single)return '<button type="button" class="btn" data-act="closeModal">Sluiten</button>';
+  if(done)return '<button type="button" class="btn" data-act="phBack">← Terug</button><span class="grow"></span><button type="button" class="btn primary" data-act="closeModal">Klaar</button>';
+  return '<button type="button" class="btn" data-act="phBack">← Terug</button>'+(S.i>0?'<button type="button" class="btn ghost" data-act="phPrev">Vorige</button>':'')+'<span class="grow"></span><button type="button" class="btn ghost" data-act="phNeverCur">Niet meer vragen</button><button type="button" class="btn" data-act="phSkip">Overslaan →</button>'}
+function phBody(){return PHA.step==='manual'?phManualHtml():PHA.step==='auto'?phAutoHtml():phStartHtml()}
+function phFoot(){if(PHA.step==='manual')return phManualFoot();
+  if(PHA.step==='auto'){const rows=phOpenRows();const picked=rows.filter(r=>r.pick).length;const rest=rows.filter(r=>!r.pick).length;
+    return (PHA.run?'<button type="button" class="btn" data-act="phStop">■ Stoppen</button>':'<button type="button" class="btn" data-act="phBackStart">← Terug</button>')+'<span class="grow"></span>'+
+      (rest&&!PHA.run?'<button type="button" class="btn" data-act="phRestManual" data-glean-id="ph-rest">Rest manueel afwerken ('+rest+')</button>':'')+'<button type="button" class="btn primary" data-act="phApprove" data-glean-id="ph-approve"'+(picked?'':' disabled')+'>✓ '+plural(picked,'foto','foto’s')+' goedkeuren</button>'}
+  return '<button type="button" class="btn" data-act="closeModal">Sluiten</button>'}
+function phManualOn(){const m=Modals[Modals.length-1];return !!m&&(m.gid==='dialog-photo-one'||(m.gid==='dialog-photos'&&PHA.step==='manual'))&&!!phCur()}
+async function phBlobToPhoto(b){if(!b||(b.type&&!/^image\//.test(b.type)))throw new Error('Dit is geen afbeelding.');const r=await resizeImage(b,PH_MAX,0.8);return r.dataUrl}
+function phB64Blob(b64,mime){const bin=atob(b64);const a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:mime||'image/jpeg'})}
+function phCleanUrl(u){u=String(u||'').trim();const g=/[?&](?:imgurl|mediaurl)=([^&#]+)/i.exec(u);if(g)try{u=decodeURIComponent(g[1])}catch(e){}return u}
+async function phFromUrl(u){u=phCleanUrl(u);
+  if(/^data:image\/[a-z+]+;base64,/i.test(u)){const m=/^data:(image\/[a-z+]+);base64,(.*)$/i.exec(u);return phBlobToPhoto(phB64Blob(m[2],m[1]))}
+  if(!/^https?:\/\/\S+$/i.test(u))throw new Error('Plak een adres dat begint met https:// (het adres van de afbeelding, niet van de webpagina).');
+  try{const r=await fetch(u,{mode:'cors'});if(r.ok){const b=await r.blob();if(/^image\//.test(b.type))return await phBlobToPhoto(b)}}catch(e){}
+  if(aiPaired()){try{const j=await Sync.call('photoFetch',{url:u},null,30000);if(j&&j.b64)return await phBlobToPhoto(phB64Blob(j.b64,j.mime))}catch(e){if(!/Onbekende actie/i.test((e&&e.message)||''))throw e}}
+  if(!/^https:/i.test(u))throw new Error('Deze website gebruikt geen beveiligde verbinding (https). Kopieer de afbeelding zelf en tik op Plak foto.');
+  await new Promise((res,rej)=>{const im=new Image();im.onload=res;im.onerror=()=>rej(new Error('Op dat adres staat geen afbeelding. Kopieer het adres van de afbeelding zelf (lang indrukken › Adres van afbeelding kopiëren).'));im.src=u});
+  return u}
+function phSave(pid,photo){const p=M.S.products[pid];if(!p)throw new Error('Dit product bestaat niet meer.');M.saveProduct({id:pid,photo});PHM.added++;PHM.url='';PHM.busy='';
+  if(PHM.single){closeModal();toast('Foto bewaard voor '+p.name+'.');return}toast('Foto bewaard voor '+p.name+'.');PHM.i++;phPaint()}
+async function phUseUrl(t){const pid=phCur();if(!pid)return;PHM.busy='Foto ophalen…';phPaint();try{const v=await phFromUrl(t);phSave(pid,v)}catch(e){PHM.busy='';phPaint();throw e}}
+async function phUseBlob(b){const pid=phCur();if(!pid)return;PHM.busy='Foto verkleinen…';phPaint();try{phSave(pid,await phBlobToPhoto(b))}catch(e){PHM.busy='';phPaint();throw e}}
+A.photoHub=()=>{if(!PHA.run&&PHA.step==='manual')PHA.step=PHA.rows.length?'auto':'start';if(!PHA.run&&!phOpenRows().length)PHA.step='start';
+  openModal({title:'Productfoto’s',gid:'dialog-photos',wide:true,live:true,body:()=>phBody(),foot:()=>phFoot(),onClose:()=>{PHA.stop=true}})};
+A.photoFind=d=>{const p=M.S.products[d.id];if(!p)return;const row=PHA.rows.find(r=>r.pid===d.id);Object.assign(PHM,{list:[d.id],i:0,single:true,cands:{},busy:'',added:0,url:''});if(row&&row.state==='klaar')PHM.cands[d.id]=row.cands.slice();
+  openModal({title:'Foto zoeken: '+p.name,gid:'dialog-photo-one',wide:true,live:true,body:()=>phManualHtml(),foot:()=>phManualFoot()})};
+A.phDom=d=>{PHA.dom=d.v;phPaint()};
+A.phEmpty=(d,el)=>{PHA.empty=!!el.checked;phPaint()};
+A.phAuto=()=>phRun();
+A.phStop=()=>{PHA.stop=true;phPaint()};
+A.phToAuto=()=>{PHA.step='auto';phPaint()};
+A.phBackStart=()=>{PHA.step='start';phPaint()};
+A.phPick=d=>{const r=PHA.rows.find(x=>x.pid===d.id);if(!r)return;r.pick=d.k&&r.pick!==d.k?d.k:'';phPaint()};
+A.phNever=d=>{quietSave(d.id,{photoSkip:true});phPaint()};
+A.phUnskip=()=>{M.tx(()=>M.products().filter(p=>p.photoSkip).forEach(p=>M.put('products',Object.assign({},p,{photoSkip:false,updatedAt:nowISO()}))));phPaint()};
+A.phOne=d=>A.photoFind(d);
+A.phApprove=()=>{const rows=phOpenRows().filter(r=>r.pick);if(!rows.length)throw new Error('Tik eerst op de foto’s die je wil gebruiken.');
+  withUndo(plural(rows.length,'foto','foto’s')+' toegevoegd.',()=>M.tx(()=>rows.forEach(r=>{const c=r.cands.find(x=>x.k===r.pick);if(c)M.saveProduct({id:r.pid,photo:c.url})})));
+  PHA.rows=PHA.rows.filter(r=>!rows.includes(r));phPaint()};
+A.phRestManual=()=>{if(PHA.run)throw new Error('Wacht tot het zoeken klaar is, of tik eerst op Stoppen.');const seen={};const pids=[];
+  phOpenRows().filter(r=>!r.pick).forEach(r=>{seen[r.pid]=1;pids.push(r.pid)});
+  const picked={};phOpenRows().filter(r=>r.pick).forEach(r=>picked[r.pid]=1);
+  phTodo(phDom(),PHA.empty).forEach(p=>{if(!seen[p.id]&&!picked[p.id]){seen[p.id]=1;pids.push(p.id)}});
+  const cands={};PHA.rows.forEach(r=>{if(seen[r.pid])cands[r.pid]=r.cands.slice()});
+  Object.assign(PHM,{list:pids,i:0,single:false,cands,busy:'',added:0,url:'',from:'auto'});PHA.step='manual';phPaint()};
+A.phManualAll=()=>{const pids=phTodo(phDom(),PHA.empty).map(p=>p.id);if(!pids.length)throw new Error('Alle producten in deze selectie hebben al een foto.');
+  Object.assign(PHM,{list:pids,i:0,single:false,cands:{},busy:'',added:0,url:'',from:'start'});PHA.step='manual';phPaint()};
+A.phBack=()=>{PHA.step=PHM.from==='auto'&&PHA.rows.length?'auto':'start';phPaint()};
+A.phPrev=()=>{if(PHM.i>0)PHM.i--;while(PHM.i>0&&M.S.products[phCur()]&&(M.S.products[phCur()].photo||M.S.products[phCur()].photoSkip))PHM.i--;PHM.busy='';PHM.url='';phPaint()};
+A.phSkip=()=>{PHM.i++;PHM.busy='';PHM.url='';phPaint()};
+A.phNeverCur=()=>{const pid=phCur();if(pid)quietSave(pid,{photoSkip:true});PHM.i++;PHM.url='';phPaint()};
+A.phUseCand=d=>{const c=(PHM.cands[d.id]||[]).find(x=>x.k===d.k);if(c)phSave(d.id,c.url)};
+A.phUrlIn=(d,el)=>{PHM.url=el.value};
+A.phUrlOk=()=>{const v=(($('#ph-url')||{}).value||PHM.url||'').trim();if(!v)throw new Error('Plak eerst het adres van de afbeelding.');return phUseUrl(v)};
+A.phFile=async(d,el)=>{const f=el.files&&el.files[0];el.value='';if(f)return phUseBlob(f)};
+A.phPaste=async()=>{const cb=navigator.clipboard;if(!cb||(!cb.read&&!cb.readText))throw new Error('Plakken met deze knop werkt niet in deze browser. Gebruik Ctrl+V, of plak het adres in het vak hieronder.');
+  try{if(cb.read){const items=await cb.read();for(const it of items){const t=(it.types||[]).find(x=>/^image\//.test(x));if(t)return phUseBlob(await it.getType(t))}
+      for(const it of items){if((it.types||[]).includes('text/plain')){const txt=(await (await it.getType('text/plain')).text()).trim();if(txt)return phUseUrl(txt)}}}
+    else{const txt=String(await cb.readText()||'').trim();if(txt)return phUseUrl(txt)}}
+  catch(e){if(e&&e.name==='NotAllowedError')throw new Error('Je browser gaf geen toegang tot het klembord. Sta het toe, of plak het adres van de afbeelding in het vak hieronder.');throw e}
+  throw new Error('Er staat geen foto of afbeeldingsadres op je klembord. Kopieer eerst een foto in Google.')};
+document.addEventListener('paste',e=>{if(!phManualOn())return;const cd=e.clipboardData;if(!cd)return;const f=Array.from(cd.files||[]).find(x=>/^image\//.test(x.type||''));
+  if(f){e.preventDefault();runAct(()=>phUseBlob(f),{},null,e);return}
+  if(e.target&&e.target.id==='ph-url')return;const t=String(cd.getData('text/plain')||'').trim();if(/^(https?:|data:image)/i.test(t)){e.preventDefault();runAct(()=>phUseUrl(t),{},null,e)}});
 
 /* ---------- VERVALDATUMS ---------- */
 VIEW_RENDER.vervaldata=function(){const f=UI.exp;const t=M.settings().thresholds;
@@ -3268,7 +3484,7 @@ function parsePairCode(code){code=String(code||'').trim().replace(/\s+/g,'');if(
   let b=code.slice(5).replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';let o;try{o=JSON.parse(decodeURIComponent(escape(atob(b))))}catch(e){throw new Error('De koppelcode is onvolledig. Kopieer hem opnieuw, volledig.')}
   if(!o||!o.k||!/^https:\/\/script\.google(usercontent)?\.com\//.test(o.u||''))throw new Error('De koppelcode bevat geen geldig Google-adres.');return {url:o.u,key:o.k}}
 /* Onderscheid: Google bereikbaar maar weigert (toegang/URL) ↔ verbinding geblokkeerd (Glean-venster, adblocker, bedrijfsnetwerk) */
-const APP_VERSION='3.23 · 29-11-2026';
+const APP_VERSION='3.25 · 29-11-2026';
 async function syncDiagnose(url){const inGlean=!!(typeof window!=='undefined'&&window.GleanBridge);
   if(inGlean)return 'Kan Google niet bereiken: de app in Glean blokkeert externe verbindingen. Koppel in de web-app (GitHub Pages) in je gewone browser.';
   let reach=false;try{const ctl=typeof AbortController!=='undefined'?new AbortController():null;const to=setTimeout(()=>ctl&&ctl.abort(),10000);await fetch(url,{method:'GET',mode:'no-cors',cache:'no-store',signal:ctl?ctl.signal:undefined});clearTimeout(to);reach=true}catch(e){}
@@ -4166,7 +4382,7 @@ const Theme={opts:[['auto','Toestel volgen'],['light','Licht'],['dark','Donker']
   isDark(t){return Theme.pal(t)!=='light'},
   apply(){const p=Theme.pal();const r=document.documentElement;r.setAttribute('data-theme',p==='light'?'light':'dark');if(p==='avond')r.setAttribute('data-pal','avond');else r.removeAttribute('data-pal');
     if(Theme._p!==p){Theme._p=p;LS.set('themeEff',p);try{A11y.apply()}catch(e){}}
-    const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',{light:'#f3fbf8',dark:'#0e1513',avond:'#16120d'}[p]);
+    const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',{light:'#fffbf3',dark:'#16120d',avond:'#16120d'}[p]);
     const b=document.getElementById&&document.getElementById('theme-btn');if(b){const d=p!=='light';const lbl=d?'Licht thema':'Donker thema';b.setAttribute('aria-pressed',String(d));b.setAttribute('aria-label',lbl);b.setAttribute('title',lbl+(['auto','dagavond'].includes(Theme.get())?' (nu automatisch)':''));b.innerHTML=ico(d?'light_mode':'dark_mode',d?'☀️':'🌙')}},
   set(t){LS.set('theme',t);if(t==='dark'||t==='avond')LS.set('themeLastDark',t);Theme.apply()},
   tick(){const before=Theme._p;Theme.apply();if(before&&before!==Theme._p){try{render()}catch(e){}}},
